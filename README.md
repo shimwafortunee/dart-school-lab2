@@ -13,4 +13,4 @@ The app displays **"Hello World"** centered on the screen using Flutter's Materi
 
 Below is the output of the application:
 
-![App Screenshot](screenshot.png)
+![App Screenshot](screenshoots/s1.PNG)
