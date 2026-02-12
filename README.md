@@ -1,17 +1,16 @@
-# hello_world
+# Hello World Flutter App
 
-A new Flutter project.
+This is a simple Flutter application developed for Lab 2.
 
-## Getting Started
+The app displays **"Hello World"** centered on the screen using Flutter's Material Design widgets.
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter
+- Dart
+- Android Emulator / Physical Device
 
-A few resources to get you started if this is your first Flutter project:
+## Result
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Below is the output of the application:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![App Screenshot](screenshot.png)
